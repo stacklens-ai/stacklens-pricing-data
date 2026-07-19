@@ -1,0 +1,1497 @@
+{
+  "version": 1,
+  "methodology": {
+    "scope": "Normalized current model pricing profiles for static pages and cost tools.",
+    "generated_from": [
+      "models.json"
+    ],
+    "note": "Rates are copied from source-tracked model fields without filling missing values. A profile is usable for text cost estimates only when both input and output rates are present."
+  },
+  "profiles": [
+    {
+      "id": "openai-gpt-4o-mini--standard",
+      "model_id": "openai-gpt-4o-mini",
+      "provider": "OpenAI",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.15,
+        "cached_input_per_million": 0.075,
+        "output_per_million": 0.6,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--openai-gpt-4o-mini--pricing"
+    },
+    {
+      "id": "openai-gpt-4o--standard",
+      "model_id": "openai-gpt-4o",
+      "provider": "OpenAI",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 2.5,
+        "cached_input_per_million": 1.25,
+        "output_per_million": 10,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--openai-gpt-4o--pricing"
+    },
+    {
+      "id": "openai-gpt-5-6-sol--standard--short_context",
+      "model_id": "openai-gpt-5-6-sol",
+      "provider": "OpenAI",
+      "profile_key": "standard.short_context",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 5,
+        "cached_input_per_million": 0.5,
+        "output_per_million": 30,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": 6.25,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "short_context",
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--openai-gpt-5-6-sol--pricing"
+    },
+    {
+      "id": "openai-gpt-5-6-sol--standard--long_context",
+      "model_id": "openai-gpt-5-6-sol",
+      "provider": "OpenAI",
+      "profile_key": "standard.long_context",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 10,
+        "cached_input_per_million": 1,
+        "output_per_million": 45,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": 12.5,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "long_context",
+        "context_threshold_tokens": 272000
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--openai-gpt-5-6-sol--pricing"
+    },
+    {
+      "id": "openai-gpt-5-6-terra--standard--short_context",
+      "model_id": "openai-gpt-5-6-terra",
+      "provider": "OpenAI",
+      "profile_key": "standard.short_context",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 2.5,
+        "cached_input_per_million": 0.25,
+        "output_per_million": 15,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": 3.125,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "short_context",
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--openai-gpt-5-6-terra--pricing"
+    },
+    {
+      "id": "openai-gpt-5-6-terra--standard--long_context",
+      "model_id": "openai-gpt-5-6-terra",
+      "provider": "OpenAI",
+      "profile_key": "standard.long_context",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 5,
+        "cached_input_per_million": 0.5,
+        "output_per_million": 22.5,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": 6.25,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "long_context",
+        "context_threshold_tokens": 272000
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--openai-gpt-5-6-terra--pricing"
+    },
+    {
+      "id": "openai-gpt-5-6-luna--standard--short_context",
+      "model_id": "openai-gpt-5-6-luna",
+      "provider": "OpenAI",
+      "profile_key": "standard.short_context",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 1,
+        "cached_input_per_million": 0.1,
+        "output_per_million": 6,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": 1.25,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "short_context",
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--openai-gpt-5-6-luna--pricing"
+    },
+    {
+      "id": "openai-gpt-5-6-luna--standard--long_context",
+      "model_id": "openai-gpt-5-6-luna",
+      "provider": "OpenAI",
+      "profile_key": "standard.long_context",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 2,
+        "cached_input_per_million": 0.2,
+        "output_per_million": 9,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": 2.5,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "long_context",
+        "context_threshold_tokens": 272000
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--openai-gpt-5-6-luna--pricing"
+    },
+    {
+      "id": "openai-gpt-5-4-mini--standard--short_context",
+      "model_id": "openai-gpt-5-4-mini",
+      "provider": "OpenAI",
+      "profile_key": "standard.short_context",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.75,
+        "cached_input_per_million": 0.075,
+        "output_per_million": 4.5,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "short_context",
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--openai-gpt-5-4-mini--pricing"
+    },
+    {
+      "id": "openai-gpt-5-4-nano--standard--short_context",
+      "model_id": "openai-gpt-5-4-nano",
+      "provider": "OpenAI",
+      "profile_key": "standard.short_context",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.2,
+        "cached_input_per_million": 0.02,
+        "output_per_million": 1.25,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "short_context",
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--openai-gpt-5-4-nano--pricing"
+    },
+    {
+      "id": "anthropic-claude-sonnet-5--standard",
+      "model_id": "anthropic-claude-sonnet-5",
+      "provider": "Anthropic",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 2,
+        "cached_input_per_million": 0.2,
+        "output_per_million": 10,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": 2.5,
+        "cache_write_1h_per_million": 4,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": "2026-08-31",
+      "source_id": "model--anthropic-claude-sonnet-5--pricing"
+    },
+    {
+      "id": "anthropic-claude-opus-4-8--standard",
+      "model_id": "anthropic-claude-opus-4-8",
+      "provider": "Anthropic",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 5,
+        "cached_input_per_million": 0.5,
+        "output_per_million": 25,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": 6.25,
+        "cache_write_1h_per_million": 10,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--anthropic-claude-opus-4-8--pricing"
+    },
+    {
+      "id": "anthropic-claude-opus-4-8--batch",
+      "model_id": "anthropic-claude-opus-4-8",
+      "provider": "Anthropic",
+      "profile_key": "batch",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 2.5,
+        "cached_input_per_million": null,
+        "output_per_million": 12.5,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--anthropic-claude-opus-4-8--pricing"
+    },
+    {
+      "id": "anthropic-claude-opus-4-8--fast",
+      "model_id": "anthropic-claude-opus-4-8",
+      "provider": "Anthropic",
+      "profile_key": "fast",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 10,
+        "cached_input_per_million": null,
+        "output_per_million": 50,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--anthropic-claude-opus-4-8--pricing"
+    },
+    {
+      "id": "anthropic-claude-sonnet-4-6--standard",
+      "model_id": "anthropic-claude-sonnet-4-6",
+      "provider": "Anthropic",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 3,
+        "cached_input_per_million": 0.3,
+        "output_per_million": 15,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": 3.75,
+        "cache_write_1h_per_million": 6,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--anthropic-claude-sonnet-4-6--pricing"
+    },
+    {
+      "id": "anthropic-claude-haiku-4-5--standard",
+      "model_id": "anthropic-claude-haiku-4-5",
+      "provider": "Anthropic",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 1,
+        "cached_input_per_million": 0.1,
+        "output_per_million": 5,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": 1.25,
+        "cache_write_1h_per_million": 2,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--anthropic-claude-haiku-4-5--pricing"
+    },
+    {
+      "id": "google-gemini-2-5-pro--standard--short_context",
+      "model_id": "google-gemini-2-5-pro",
+      "provider": "Google",
+      "profile_key": "standard.short_context",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 1.25,
+        "cached_input_per_million": 0.125,
+        "output_per_million": 10,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": 4.5
+      },
+      "conditions": {
+        "context_tier": "short_context",
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-2-5-pro--pricing"
+    },
+    {
+      "id": "google-gemini-2-5-pro--standard--long_context",
+      "model_id": "google-gemini-2-5-pro",
+      "provider": "Google",
+      "profile_key": "standard.long_context",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 2.5,
+        "cached_input_per_million": 0.25,
+        "output_per_million": 15,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": 4.5
+      },
+      "conditions": {
+        "context_tier": "long_context",
+        "context_threshold_tokens": 200000
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-2-5-pro--pricing"
+    },
+    {
+      "id": "google-gemini-2-5-pro--batch--short_context",
+      "model_id": "google-gemini-2-5-pro",
+      "provider": "Google",
+      "profile_key": "batch.short_context",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.625,
+        "cached_input_per_million": null,
+        "output_per_million": 5,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "short_context",
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-2-5-pro--pricing"
+    },
+    {
+      "id": "google-gemini-2-5-pro--batch--long_context",
+      "model_id": "google-gemini-2-5-pro",
+      "provider": "Google",
+      "profile_key": "batch.long_context",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 1.25,
+        "cached_input_per_million": null,
+        "output_per_million": 7.5,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "long_context",
+        "context_threshold_tokens": 200000
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-2-5-pro--pricing"
+    },
+    {
+      "id": "google-gemini-2-5-flash--standard--text",
+      "model_id": "google-gemini-2-5-flash",
+      "provider": "Google",
+      "profile_key": "standard.text",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.3,
+        "cached_input_per_million": 0.03,
+        "output_per_million": 2.5,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-2-5-flash--pricing"
+    },
+    {
+      "id": "google-gemini-2-5-flash--standard--audio",
+      "model_id": "google-gemini-2-5-flash",
+      "provider": "Google",
+      "profile_key": "standard.audio",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 1,
+        "cached_input_per_million": 0.1,
+        "output_per_million": 2.5,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-2-5-flash--pricing"
+    },
+    {
+      "id": "gemini-2.5-flash-lite--standard--text",
+      "model_id": "gemini-2.5-flash-lite",
+      "provider": "Google",
+      "profile_key": "standard.text",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.1,
+        "cached_input_per_million": 0.01,
+        "output_per_million": 0.4,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": 1
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--gemini-2.5-flash-lite--pricing"
+    },
+    {
+      "id": "gemini-2.5-flash-lite--standard--audio",
+      "model_id": "gemini-2.5-flash-lite",
+      "provider": "Google",
+      "profile_key": "standard.audio",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.3,
+        "cached_input_per_million": null,
+        "output_per_million": 0.4,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--gemini-2.5-flash-lite--pricing"
+    },
+    {
+      "id": "gemini-2.5-flash-lite--batch--text",
+      "model_id": "gemini-2.5-flash-lite",
+      "provider": "Google",
+      "profile_key": "batch.text",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.05,
+        "cached_input_per_million": null,
+        "output_per_million": 0.2,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--gemini-2.5-flash-lite--pricing"
+    },
+    {
+      "id": "gemini-2.5-flash-lite--batch--audio",
+      "model_id": "gemini-2.5-flash-lite",
+      "provider": "Google",
+      "profile_key": "batch.audio",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.15,
+        "cached_input_per_million": null,
+        "output_per_million": 0.2,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--gemini-2.5-flash-lite--pricing"
+    },
+    {
+      "id": "deepseek-v4-pro--standard--cache_miss",
+      "model_id": "deepseek-v4-pro",
+      "provider": "DeepSeek",
+      "profile_key": "standard.cache_miss",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.435,
+        "cached_input_per_million": 0.003625,
+        "output_per_million": 0.87,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--deepseek-v4-pro--pricing"
+    },
+    {
+      "id": "deepseek-v4-flash-non-thinking--standard--cache_miss",
+      "model_id": "deepseek-v4-flash-non-thinking",
+      "provider": "DeepSeek",
+      "profile_key": "standard.cache_miss",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.14,
+        "cached_input_per_million": 0.0028,
+        "output_per_million": 0.28,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--deepseek-v4-flash-non-thinking--pricing"
+    },
+    {
+      "id": "anthropic-claude-fable-5--standard",
+      "model_id": "anthropic-claude-fable-5",
+      "provider": "Anthropic",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 10,
+        "cached_input_per_million": 1,
+        "output_per_million": 50,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": 12.5,
+        "cache_write_1h_per_million": 20,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--anthropic-claude-fable-5--pricing"
+    },
+    {
+      "id": "anthropic-claude-mythos-5--standard",
+      "model_id": "anthropic-claude-mythos-5",
+      "provider": "Anthropic",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 10,
+        "cached_input_per_million": 1,
+        "output_per_million": 50,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": 12.5,
+        "cache_write_1h_per_million": 20,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--anthropic-claude-mythos-5--pricing"
+    },
+    {
+      "id": "anthropic-claude-mythos-5--batch",
+      "model_id": "anthropic-claude-mythos-5",
+      "provider": "Anthropic",
+      "profile_key": "batch",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 5,
+        "cached_input_per_million": null,
+        "output_per_million": 25,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--anthropic-claude-mythos-5--pricing"
+    },
+    {
+      "id": "google-gemini-3-5-flash--standard",
+      "model_id": "google-gemini-3-5-flash",
+      "provider": "Google",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 1.5,
+        "cached_input_per_million": 0.15,
+        "output_per_million": 9,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-3-5-flash--pricing"
+    },
+    {
+      "id": "google-gemini-3-5-live-translate-preview--standard",
+      "model_id": "google-gemini-3-5-live-translate-preview",
+      "provider": "Google",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.25,
+        "cached_input_per_million": 0.025,
+        "output_per_million": 1.5,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-3-5-live-translate-preview--pricing"
+    },
+    {
+      "id": "google-gemini-3-flash-preview--standard",
+      "model_id": "google-gemini-3-flash-preview",
+      "provider": "Google",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.5,
+        "cached_input_per_million": 0.05,
+        "output_per_million": 3,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-3-flash-preview--pricing"
+    },
+    {
+      "id": "google-gemini-3-1-flash-lite--standard",
+      "model_id": "google-gemini-3-1-flash-lite",
+      "provider": "Google",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.25,
+        "cached_input_per_million": 0.025,
+        "output_per_million": 1.5,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-3-1-flash-lite--pricing"
+    },
+    {
+      "id": "google-gemini-3-1-pro-preview--standard",
+      "model_id": "google-gemini-3-1-pro-preview",
+      "provider": "Google",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 2,
+        "cached_input_per_million": 0.2,
+        "output_per_million": 12,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-3-1-pro-preview--pricing"
+    },
+    {
+      "id": "groq-gpt-oss-20b--standard",
+      "model_id": "groq-gpt-oss-20b",
+      "provider": "Groq",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.075,
+        "cached_input_per_million": 0.037,
+        "output_per_million": 0.3,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--groq-gpt-oss-20b--pricing"
+    },
+    {
+      "id": "groq-gpt-oss-120b--standard",
+      "model_id": "groq-gpt-oss-120b",
+      "provider": "Groq",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.15,
+        "cached_input_per_million": 0.075,
+        "output_per_million": 0.6,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--groq-gpt-oss-120b--pricing"
+    },
+    {
+      "id": "groq-llama-4-scout--standard",
+      "model_id": "groq-llama-4-scout",
+      "provider": "Groq",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.11,
+        "cached_input_per_million": null,
+        "output_per_million": 0.34,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--groq-llama-4-scout--pricing"
+    },
+    {
+      "id": "groq-qwen3-32b--standard",
+      "model_id": "groq-qwen3-32b",
+      "provider": "Groq",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.29,
+        "cached_input_per_million": null,
+        "output_per_million": 0.59,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--groq-qwen3-32b--pricing"
+    },
+    {
+      "id": "google-gemini-1-5-flash--standard--short_context",
+      "model_id": "google-gemini-1-5-flash",
+      "provider": "Google",
+      "profile_key": "standard.short_context",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.075,
+        "cached_input_per_million": 0.01875,
+        "output_per_million": 0.3,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "short_context",
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-1-5-flash--pricing"
+    },
+    {
+      "id": "google-gemini-1-5-flash--standard--long_context",
+      "model_id": "google-gemini-1-5-flash",
+      "provider": "Google",
+      "profile_key": "standard.long_context",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.15,
+        "cached_input_per_million": 0.0375,
+        "output_per_million": 0.6,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "long_context",
+        "context_threshold_tokens": 128000
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-1-5-flash--pricing"
+    },
+    {
+      "id": "google-gemini-1-5-pro--standard--short_context",
+      "model_id": "google-gemini-1-5-pro",
+      "provider": "Google",
+      "profile_key": "standard.short_context",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 1.25,
+        "cached_input_per_million": null,
+        "output_per_million": 5,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "short_context",
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-1-5-pro--pricing"
+    },
+    {
+      "id": "google-gemini-1-5-pro--standard--long_context",
+      "model_id": "google-gemini-1-5-pro",
+      "provider": "Google",
+      "profile_key": "standard.long_context",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 2.5,
+        "cached_input_per_million": null,
+        "output_per_million": 10,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "long_context",
+        "context_threshold_tokens": 128000
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--google-gemini-1-5-pro--pricing"
+    },
+    {
+      "id": "cohere-command-r-08-2024--standard",
+      "model_id": "cohere-command-r-08-2024",
+      "provider": "Cohere",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.15,
+        "cached_input_per_million": null,
+        "output_per_million": 0.6,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--cohere-command-r-08-2024--pricing"
+    },
+    {
+      "id": "cohere-command-r-plus-08-2024--standard",
+      "model_id": "cohere-command-r-plus-08-2024",
+      "provider": "Cohere",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 2.5,
+        "cached_input_per_million": null,
+        "output_per_million": 10,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--cohere-command-r-plus-08-2024--pricing"
+    },
+    {
+      "id": "cohere-command-a-05-2026--standard",
+      "model_id": "cohere-command-a-05-2026",
+      "provider": "Cohere",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 2.5,
+        "cached_input_per_million": null,
+        "output_per_million": 10,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--cohere-command-a-05-2026--pricing"
+    },
+    {
+      "id": "mistral-medium-3-5--standard",
+      "model_id": "mistral-medium-3-5",
+      "provider": "Mistral",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 1.5,
+        "cached_input_per_million": 0.15,
+        "output_per_million": 7.5,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--mistral-medium-3-5--pricing"
+    },
+    {
+      "id": "mistral-medium-3-5--batch",
+      "model_id": "mistral-medium-3-5",
+      "provider": "Mistral",
+      "profile_key": "batch",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.75,
+        "cached_input_per_million": null,
+        "output_per_million": 3.75,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--mistral-medium-3-5--pricing"
+    },
+    {
+      "id": "moonshot-kimi-k3--standard",
+      "model_id": "moonshot-kimi-k3",
+      "provider": "Moonshot AI",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 3,
+        "cached_input_per_million": 0.3,
+        "output_per_million": 15,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--moonshot-kimi-k3--pricing"
+    },
+    {
+      "id": "moonshot-kimi-k2-7-code--standard",
+      "model_id": "moonshot-kimi-k2-7-code",
+      "provider": "Moonshot AI",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.95,
+        "cached_input_per_million": 0.19,
+        "output_per_million": 4,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--moonshot-kimi-k2-7-code--pricing"
+    },
+    {
+      "id": "moonshot-kimi-k2-7-code-highspeed--standard",
+      "model_id": "moonshot-kimi-k2-7-code-highspeed",
+      "provider": "Moonshot AI",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 1.9,
+        "cached_input_per_million": 0.38,
+        "output_per_million": 8,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--moonshot-kimi-k2-7-code-highspeed--pricing"
+    },
+    {
+      "id": "moonshot-kimi-k2-6--standard",
+      "model_id": "moonshot-kimi-k2-6",
+      "provider": "Moonshot AI",
+      "profile_key": "standard",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 0.95,
+        "cached_input_per_million": 0.16,
+        "output_per_million": 4,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": null,
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--moonshot-kimi-k2-6--pricing"
+    },
+    {
+      "id": "xai-grok-4-5--standard--short_context",
+      "model_id": "xai-grok-4-5",
+      "provider": "xAI",
+      "profile_key": "standard.short_context",
+      "is_default": true,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 2,
+        "cached_input_per_million": 0.5,
+        "output_per_million": 6,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "short_context",
+        "context_threshold_tokens": null
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--xai-grok-4-5--pricing"
+    },
+    {
+      "id": "xai-grok-4-5--standard--long_context",
+      "model_id": "xai-grok-4-5",
+      "provider": "xAI",
+      "profile_key": "standard.long_context",
+      "is_default": false,
+      "currency": "USD",
+      "unit": "per 1M tokens",
+      "rates": {
+        "input_per_million": 4,
+        "cached_input_per_million": 1,
+        "output_per_million": 12,
+        "audio_input_per_million": null,
+        "cached_audio_input_per_million": null,
+        "audio_output_per_million": null,
+        "cache_write_per_million": null,
+        "cache_write_5m_per_million": null,
+        "cache_write_1h_per_million": null,
+        "cache_storage_per_million_per_hour": null
+      },
+      "conditions": {
+        "context_tier": "long_context",
+        "context_threshold_tokens": 200000
+      },
+      "pricing_effective_until": null,
+      "source_id": "model--xai-grok-4-5--pricing"
+    }
+  ]
+}

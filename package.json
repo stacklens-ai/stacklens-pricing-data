@@ -1,0 +1,37 @@
+{
+  "name": "@stacklens/pricing-data",
+  "version": "0.1.0",
+  "description": "Source-tracked AI model pricing data with validation and cost helpers.",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "data",
+    "index.mjs",
+    "index.d.ts"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    },
+    "./models.json": "./data/models.json",
+    "./pricing.json": "./data/pricing.json",
+    "./sources.json": "./data/sources.json",
+    "./pricing-history.json": "./data/pricing-history.json"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-from-stacklens.mjs",
+    "validate": "node scripts/validate.mjs",
+    "validate:append-only": "node scripts/check-append-only.mjs",
+    "test": "node --test test.mjs && npm run validate",
+    "example": "node examples/monthly-cost.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stacklens-ai/stacklens-pricing-data.git"
+  },
+  "homepage": "https://stacklensai.com/pricing"
+}
